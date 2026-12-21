@@ -1,0 +1,27 @@
+Module 1: SQL for Data Science and Feature Engineering
+
+Goal:
+Build expert-level querying skills for data analysis, data cleaning, and feature engineering.
+
+Core Topics:
+- SQL fundamentals: SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT, and aliases
+- JOIN types: INNER, LEFT, RIGHT, FULL, and SELF JOINs
+- Subqueries: nested, scalar, and correlated subqueries
+- Window functions: ROW_NUMBER, RANK, NTILE, LAG, LEAD, and running totals
+- Common Table Expressions (CTEs): standard and recursive queries
+- Aggregations: COUNT, SUM, AVG, MIN, MAX, GROUPING SETS, ROLLUP, and CUBE
+- Data filtering and cleaning: handling NULL values, deduplication, and normalization
+- A/B testing: calculating lift metrics and statistical significance from raw logs
+- Feature engineering: time-based features, event funnels, and retention cohorts
+- Query optimization: understanding and interpreting EXPLAIN plans
+
+Mini Projects:
+- Analyze marketing funnel events
+- Engineer features for user churn prediction
+
+Tools:
+- PostgreSQL
+- SQLite
+- BigQuery
+- Mode
+- Redash
